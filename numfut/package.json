@@ -1,0 +1,16 @@
+{
+  "name": "numfut",
+  "version": "1.0.0",
+  "description": "NumFut - O Jogo dos Numeros. Online multiplayer soccer game.",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2",
+    "uuid": "^9.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
